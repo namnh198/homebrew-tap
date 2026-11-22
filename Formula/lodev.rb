@@ -8,22 +8,22 @@ class Lodev < Formula
   on_macos do
     on_arm do
       url "https://github.com/namnh198/lodev/releases/download/v0.1.12/lodev_0.1.12_darwin_arm64.tar.gz"
-      sha256 "9650c7f92bfe476c88fb8ca2511462a59b36e787d42ea6bcf7ff5144f8a9919e"
+      sha256 "ba9f1332f074dc0683c85772dfcf74c3c57022708c6c9ba399d2468c0167e062"
     end
     on_intel do
       url "https://github.com/namnh198/lodev/releases/download/v0.1.12/lodev_0.1.12_darwin_amd64.tar.gz"
-      sha256 "3076ef1f1fb272fc826040c6b5763d4843a2f0e00e5763803ce5eb0054b4c7cb"
+      sha256 "c7c75acfa21f4c937c19e6b17b727351d28b938c0fa133839a0e2f111eb1c2cd"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/namnh198/lodev/releases/download/v0.1.12/lodev_0.1.12_linux_arm64.tar.gz"
-      sha256 "9e533b8a83ed480403eb455487f26f640b186862b3d3f4b9a938c3b5a03fce60"
+      sha256 "8adc2027ffda72df0b79226742a1c9c1136173f6cce667e0eea0e99508547f08"
     end
     on_intel do
       url "https://github.com/namnh198/lodev/releases/download/v0.1.12/lodev_0.1.12_linux_amd64.tar.gz"
-      sha256 "cc22081995192d04e51e4e36ebd15b58ac0b8d0ba41f6f499233cd82b3435308"
+      sha256 "1fa0563e6b2d3a34cf63075a5776836cc749b9b4b9abdec2d7975deb0f41ed2c"
     end
   end
 
