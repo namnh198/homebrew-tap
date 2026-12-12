@@ -3,27 +3,27 @@ class Lodev < Formula
   desc "DDEV-like local PHP development with shared Docker services"
   homepage "https://github.com/namnh198/lodev"
   license "MIT"
-  version "0.1.12"
+  version "0.1.13"
 
   on_macos do
     on_arm do
-      url "https://github.com/namnh198/lodev/releases/download/v0.1.12/lodev_0.1.12_darwin_arm64.tar.gz"
-      sha256 "ba9f1332f074dc0683c85772dfcf74c3c57022708c6c9ba399d2468c0167e062"
+      url "https://github.com/namnh198/lodev/releases/download/v0.1.13/lodev_0.1.13_darwin_arm64.tar.gz"
+      sha256 "b254ea20913b2b47b5654dbf60905aae69cafb3d7c2ca3e9cd5de6328f2851ee"
     end
     on_intel do
-      url "https://github.com/namnh198/lodev/releases/download/v0.1.12/lodev_0.1.12_darwin_amd64.tar.gz"
-      sha256 "c7c75acfa21f4c937c19e6b17b727351d28b938c0fa133839a0e2f111eb1c2cd"
+      url "https://github.com/namnh198/lodev/releases/download/v0.1.13/lodev_0.1.13_darwin_amd64.tar.gz"
+      sha256 "501a5ea01485ba8ce017a6d0bb97186c88426faee457bf546531027faf0d33aa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/namnh198/lodev/releases/download/v0.1.12/lodev_0.1.12_linux_arm64.tar.gz"
-      sha256 "8adc2027ffda72df0b79226742a1c9c1136173f6cce667e0eea0e99508547f08"
+      url "https://github.com/namnh198/lodev/releases/download/v0.1.13/lodev_0.1.13_linux_arm64.tar.gz"
+      sha256 "31b27fcaad05a5015934fbfc288c0e7a8e2a468ec33581fa50dea20c6dfdf0fe"
     end
     on_intel do
-      url "https://github.com/namnh198/lodev/releases/download/v0.1.12/lodev_0.1.12_linux_amd64.tar.gz"
-      sha256 "1fa0563e6b2d3a34cf63075a5776836cc749b9b4b9abdec2d7975deb0f41ed2c"
+      url "https://github.com/namnh198/lodev/releases/download/v0.1.13/lodev_0.1.13_linux_amd64.tar.gz"
+      sha256 "4eea8a37754cfbf1bf088fe60468df60612415b971c53937fa3b6c42335cedcd"
     end
   end
 
